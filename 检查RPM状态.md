@@ -1,1 +1,0 @@
- cat /sys/kernel/debug/rpm_stats
